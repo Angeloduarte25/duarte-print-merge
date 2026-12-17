@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Junte vários prints em uma única imagem, sem enviar arquivos a servidores."><title>Duarte Print Merge V1.0</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body>
+<header><div class="brand"><div class="mark"><span></span><span></span><span></span><span></span></div><div><strong>Duarte <b>Print Merge</b></strong><small>V1.0</small></div></div><div class="private"><span>●</span> Processamento local</div></header>
+<main>
+<div class="intro"><h1>Seus prints, <em>uma só imagem.</em></h1><p>Organize capturas de tela em uma montagem e baixe o resultado em segundos.</p></div>
+<div class="workspace">
+<aside class="panel controls">
+<h2>Imagens <span id="count" class="count">0</span></h2>
+<label class="drop" id="drop" tabindex="0" for="files"><div class="uploadicon">↑</div><strong>Selecione ou arraste seus prints</strong><span>PNG, JPG, WEBP e outros formatos compatíveis</span><span class="choose">Adicionar imagens</span></label>
+<input type="file" id="files" accept="image/*" multiple hidden>
+<div class="listhead"><span>Ordem das imagens</span><button type="button" id="clear" class="textbutton" disabled>Limpar</button></div>
+<div id="list"></div>
+<div class="divider"></div>
+<h2>Configurar montagem</h2>
+<label class="field">Colunas<select id="columns"><option value="1">1 coluna</option><option value="2" selected>2 colunas</option><option value="3">3 colunas</option><option value="4">4 colunas</option></select></label>
+<label class="field">Largura da imagem final<select id="width"><option value="1920">1920 px</option><option value="3000" selected>3000 px · alta resolução</option><option value="4800">4800 px</option><option value="original">Resolução original (quando possível)</option></select></label>
+<div class="twocol"><label class="field">Espaçamento<select id="gap"><option value="0">Sem espaço</option><option value="12" selected>12 px</option><option value="24">24 px</option></select></label><label class="field">Fundo<select id="background"><option value="#ffffff">Branco</option><option value="#111827">Escuro</option><option value="#dce4ef">Cinza</option></select></label></div>
+<label class="check"><input type="checkbox" id="numbers" checked> Numerar os prints</label>
+<label class="field">Formato de exportação<select id="format"><option value="image/png">PNG · qualidade sem perdas</option><option value="image/jpeg">JPG · arquivo menor</option></select></label><label id="qualityField" class="field" hidden>Qualidade JPG <span id="qualityValue">90%</span><input type="range" id="quality" min="40" max="100" value="90"></label>
+</aside>
+<section class="panel preview"><div class="previewhead"><div><h2>Pré-visualização</h2><p id="dimensions">Adicione imagens para começar.</p></div><button class="primary" id="download" disabled>↓ Baixar montagem</button></div><div class="stage" id="stage"><div class="empty" id="empty"><div class="tiles"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Sua montagem aparece aqui</h3><p>Para juntar seis prints, adicione as imagens e escolha duas ou três colunas.</p></div><canvas id="canvas" hidden></canvas></div><p class="status" id="status" role="status" aria-live="polite"></p></section>
+</div>
+</main><footer>Desenvolvido por Ângelo Braga Duarte <span>·</span> <a href="https://github.com/Angeloduarte25" target="_blank" rel="noopener">GitHub</a></footer>
+</body></html>
