@@ -100,3 +100,19 @@ $("download").onclick=()=>{
  },type,Number($("quality").value)/100);
 };
 renderList();render();
+
+// Copia o BR Code sem alterar o conteúdo fornecido pelo beneficiário.
+$("copy-pix").addEventListener("click",async()=>{
+ const code=$("pix-code"),msg=$("pix-status");
+ try{
+  if(navigator.clipboard&&window.isSecureContext){
+   await navigator.clipboard.writeText(code.value);
+   msg.textContent="Código Pix copiado. Abra o aplicativo do seu banco.";
+   return;
+  }
+ }catch{}
+ code.focus();code.select();code.setSelectionRange(0,code.value.length);
+ let copied=false;
+ try{copied=document.execCommand("copy");}catch{}
+ msg.textContent=copied?"Código Pix copiado. Abra o aplicativo do seu banco.":"Código selecionado. Pressione Ctrl+C ou use a opção Copiar.";
+});

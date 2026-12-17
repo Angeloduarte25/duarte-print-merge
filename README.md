@@ -1,4 +1,4 @@
-# Duarte Print Merge V1.0
+# Duarte Print Merge V1.1
 
 Ferramenta web para reunir capturas de tela e imagens em um único arquivo PNG ou JPG.
 
@@ -11,6 +11,10 @@ Ferramenta web para reunir capturas de tela e imagens em um único arquivo PNG o
 5. Clique em **Baixar montagem**.
 
 Para seis prints, use duas colunas para favorecer a leitura ou três para uma montagem mais compacta.
+
+## Apoio voluntário
+
+A seção de apoio oferece QR Code e Pix Copia e Cola sem valor fixo. A transferência acontece no aplicativo bancário; o site não processa pagamentos nem confirma recebimentos. A contribuição é totalmente opcional.
 
 ## Tecnologias
 
